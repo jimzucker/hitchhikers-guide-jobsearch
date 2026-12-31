@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Hitchhiker’s Guide to Job Searches</title>
+<meta name="description" content="A free 11-step system for getting found by recruiters: pick one job title, pass the ATS, match your LinkedIn, show proof.">
+<meta property="og:title" content="The Hitchhiker’s Guide to Job Searches">
+<meta property="og:description" content="Get found by recruiters instead of applying into the void. Eleven steps, free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jimzucker.github.io/hitchhikers-guide-jobsearch/">
+<link rel="canonical" href="https://jimzucker.github.io/hitchhikers-guide-jobsearch/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sign:#00684a;--line:#ffc91f;--bg:light-dark(#fff,#1b1d1f);--ink:light-dark(#1d2022,#f0f1ef);--soft:light-dark(#53595d,#b6bbbd);--rule:light-dark(#d8dbdc,#3b4043);--mark:light-dark(#00684a,#5fd3ad)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,"Highway Gothic",system-ui,sans-serif}
+h1,h2,h3,p,ul{margin:0}h1,h2,h3{line-height:1.1;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px)}
+a{color:inherit;text-underline-offset:3px}img{max-width:100%;height:auto}
+.in{max-width:1120px;margin:auto}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+:focus-visible{outline:3px solid var(--line);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:#2a2d2f;color:#fff}
+.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px);align-items:center}
+.sign{background:var(--sign);border:4px solid #fff;outline:6px solid var(--sign);border-radius:18px;padding:clamp(24px,3.4vw,44px)}
+.sign h1{font-size:clamp(33px,4.5vw,52px)}
+.sign p{font-size:19px;margin:16px 0 24px}
+.go{display:inline-block;background:var(--line);color:#1d2022;font-weight:800;text-decoration:none;padding:13px 22px 10px;border-radius:8px}
+.mock label{display:block;font-weight:600;margin-bottom:8px}
+select{width:100%;min-height:48px;padding:8px 12px;font:600 17px Overpass,system-ui,sans-serif;border:2px solid #8b9194;border-radius:8px;background:#fff;color:#1d2022;color-scheme:light}
+.res{background:#fff;color:#1d2022;border-radius:12px;margin-top:18px;overflow:hidden}
+.q{background:#e6e9ea;padding:14px 18px 11px}
+.res ul{list-style:none;padding:0}.res li{display:flex;justify-content:space-between;gap:12px;padding:13px 18px 10px;border-top:1px solid #d8dbdc}
+.res li.you{background:var(--line);font-weight:800}
+#say{margin-top:14px;font-weight:600;min-height:3.1em}
+small{font-size:14px;color:#c6cbcd}
+.lane{height:8px;background:repeating-linear-gradient(90deg,var(--line) 0 48px,#2a2d2f 48px 84px)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="top"><div class="band"><div class="in hero">
+<div class="sign">
+<h1>The Hitchhiker’s Guide to Job Searches</h1>
+<p>Get found by recruiters instead of applying into the void.</p>
+<a class="go" href="#steps">Start with step 1</a>
+</div>
+<div class="mock">
+<label for="t">Your headline on LinkedIn</label>
+<select id="t">
+<option value="1">Engineering Manager</option>
+<option value="0" selected>Delivery Manager</option>
+<option value="0">VP of Credit Derivatives</option>
+<option value="0">MD of Structured Products</option>
+</select>
+<div class="res"><p class="q">A recruiter searches for <b>Engineering Manager</b></p><ul id="r"></ul></div>
+<p id="say" aria-live="polite"></p>
+<small>A simplified illustration, with made-up candidates.</small>
+</div>
+</div></div><div class="lane"></div></header>
+
+<style>
+.why{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 56px}
+.why p+p{margin-top:12px}
+@media(max-width:820px){.why{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band"><div class="in why">
+<h2>Recruiters search first. Be what they find.</h2>
+<div>
+<p>Most people treat applying as the main path. But recruiters start by searching LinkedIn and their applicant tracking system (ATS) for exact job titles, matching keywords and profiles that clearly fit the role.</p>
+<p>If your profile doesn’t match the search, you don’t show up. That is how people send 100 applications and hear nothing back.</p>
+<p>I worked this system out by trial and error. It has one rule: <b>show proof, not claims.</b></p>
+</div>
+</div></section>
+
+<style>
+#steps{border-top:1px solid var(--rule)}
+.prog{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;margin:14px 0 34px;color:var(--soft)}
+.prog button{font:600 16px Overpass,system-ui,sans-serif;color:var(--ink);background:none;border:1px solid var(--rule);border-radius:8px;min-height:44px;padding:4px 14px 0;cursor:pointer}
+ol{list-style:none;margin:0;padding:0}
+ol>li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:0 24px;position:relative;padding-bottom:44px}
+ol>li:not(:last-child)::before{content:"";position:absolute;left:30px;top:64px;bottom:0;width:4px;background:repeating-linear-gradient(var(--line) 0 18px,transparent 18px 30px)}
+.no{width:64px;height:56px;display:grid;place-items:center;background:var(--sign);color:#fff;border-radius:10px;box-shadow:inset 0 0 0 3px var(--sign),inset 0 0 0 5px #fff;font-size:25px;font-weight:800;padding-top:5px}
+.hd{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;margin-bottom:6px}
+h3{font-size:clamp(21px,2.4vw,26px)}
+.done{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;color:var(--soft);font-size:16px}
+.done input{width:22px;height:22px;margin:0 0 4px;accent-color:var(--sign)}
+.b{max-width:70ch}.b>*+*{margin-top:12px}.b ul{padding-left:20px}.b li+li{margin-top:4px}
+.b b{color:var(--mark)}
+li:has(.done :checked) .b{opacity:.72}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pair div{border:1px solid var(--rule);border-radius:10px;padding:14px 16px 11px}
+.pair span{display:block;color:var(--soft);font-size:15px}
+figure{margin:0}figure img{display:block;border:1px solid var(--rule);border-radius:10px}figcaption{color:var(--soft);font-size:15px;margin-top:8px}
+@media(max-width:600px){ol>li{grid-template-columns:48px minmax(0,1fr);gap:0 14px}.no{width:48px;height:48px;font-size:21px}ol>li:not(:last-child)::before{left:22px;top:56px}.hd{min-height:48px}.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="steps"><div class="in">
+<h2>Eleven steps, in order</h2>
+<div class="prog"><span id="n" aria-live="polite">Tick each step as you go.</span><button id="reset" hidden>Clear ticks</button></div>
+<ol>
+<li><span class="no">1</span><div><div class="hd"><h3>Pick one job title</h3></div><div class="b">
+<p>Browse LinkedIn and choose the title you want most. ATS software looks for exact matches, so go for one that many companies use, and stick to it.</p>
+<div class="pair"><div><span>Hard to search for</span>Delivery Manager<br>VP of Credit Derivatives<br>MD of Structured Products</div><div><span>Standard</span>Senior Software Developer<br>Solutions Architect<br>Engineering Manager</div></div>
+</div></div></li>
+<li><span class="no">2</span><div><div class="hd"><h3>Check that your resume passes ATS</h3></div><div class="b">
+<p>Don’t skip this. A scanner checks your keywords, formatting and ATS compatibility. I used <a href="https://www.jobscan.co/?ref=4767321&amp;utm_source=referral-program&amp;utm_medium=referral&amp;utm_campaign=10-scan-referral-program" rel="sponsored">Jobscan</a> (my referral link). It cost me about $70 for three months, with two free scans to start.</p>
+</div></div></li>
+<li><span class="no">3</span><div><div class="hd"><h3>Score it against real job descriptions</h3></div><div class="b">
+<p>Run your resume and LinkedIn profile against jobs you want. The first score will probably be lower than you expect.</p>
+<p>Then match the job title exactly. If the posting says “Manager, Engineering” and you wrote “Engineering Manager”, change it. Yes, it’s dumb. Do it anyway.</p>
+</div></div></li>
+<li><span class="no">4</span><div><div class="hd"><h3>Build one strong resume</h3></div><div class="b">
+<p>Pick one job and optimize for it until you score <b>75 to 80% or better</b>.</p>
+<ul><li>Add Core Skills and Certifications sections.</li><li>Rename your skills to the words the posting uses.</li><li>Rewrite bullets around those keywords, for work you have really done.</li><li>At about 75%, delete your summary and generate a new one.</li></ul>
+<figure><img src="images/AI-generated-bullets.png" width="1070" height="874" loading="lazy" style="max-width:min(100%,460px)" alt="Resume scanner listing missing skills, with suggested bullet phrases for caching solutions"><figcaption>The scanner shows which skills are missing and suggests wording. Edit it so it’s true of you.</figcaption></figure>
+</div></div></li>
+<li><span class="no">5</span><div><div class="hd"><h3>Make LinkedIn match your resume</h3></div><div class="b">
+<p>Recruiters compare the two. Your fit should be obvious in <b>10 seconds</b>.</p>
+<ul><li>Make your job title the headline, such as “AWS Solutions Architect | Engineering Manager”.</li><li>Copy your resume bullets across. Use the strong ones and don’t be shy.</li><li>Add skills and certifications. Overlapping skills are fine.</li><li>Use a good photo, a clean email address and a first-last public URL.</li></ul>
+</div></div></li>
+<li><span class="no">6</span><div><div class="hd"><h3>Turn on “Open to Work”</h3></div><div class="b">
+<p>Already on? Turn it off and on again. Add standard job titles, then choose who can see it. Posting it publicly is optional.</p>
+<div class="pair"><figure><img src="images/OpenToWork-screen1.png" width="1104" height="1164" loading="lazy" alt="LinkedIn Open to Work form with the job titles field highlighted"><figcaption>Add your standard titles here.</figcaption></figure><figure><img src="images/OpenToWork-screen2.png" width="1098" height="1190" loading="lazy" alt="LinkedIn Open to Work form with the Recruiters only option highlighted"><figcaption>“Recruiters only” is the quieter choice. LinkedIn says it can’t guarantee your employer won’t see it.</figcaption></figure></div>
+</div></div></li>
+<li><span class="no">7</span><div><div class="hd"><h3>Put your resume everywhere</h3></div><div class="b">
+<p>Upload it and make it searchable on LinkedIn, Dice, Glassdoor, CareerBuilder, Wellfound, Talentify and TheLadders. More places to be found means more inbound.</p>
+</div></div></li>
+<li><span class="no">8</span><div><div class="hd"><h3>Use Upwork to build proof</h3></div><div class="b">
+<p>At first the goal is experience and credibility, not money. Say what you do, who you help and what results you deliver.</p>
+<div class="pair"><div><span>Generic</span>DevOps Engineer<br>“I do DevOps”</div><div><span>Searchable</span>CTO-Level Fintech &amp; DevOps | AWS, CI/CD, Trading Systems<br>“I help fintech companies build trading systems”</div></div>
+<p>Then add three to five portfolio items, such as a Kafka project, a CI/CD pipeline or a cost optimization. Give each a short description, three to five skills and what you delivered.</p>
+</div></div></li>
+<li><span class="no">9</span><div><div class="hd"><h3>Track it like a project (optional)</h3></div><div class="b">
+<p>Use Jira or any Kanban board with four columns: To Do, Planned, In Progress, Done.</p>
+</div></div></li>
+<li><span class="no">10</span><div><div class="hd"><h3>Apply smarter</h3></div><div class="b">
+<p>Send <b>3 to 10 applications a day</b>. For each one, customize the resume, match the title exactly and reach a 75% score first.</p>
+</div></div></li>
+<li><span class="no">11</span><div><div class="hd"><h3>Stay active</h3></div><div class="b">
+<p>Once a week, post something: progress, a lesson or a new certification. Attend one webinar a week too.</p>
+</div></div></li>
+</ol>
+</div></section>
+
+<div class="lane"></div>
+<section class="top band"><div class="in why">
+<h2>Make it easy for recruiters</h2>
+<div>
+<p>If they can’t quickly see what you do, which jobs you fit and why you match, they move on.</p>
+<p>Did this help, or did something work better for you? <a href="https://github.com/jimzucker/hitchhikers-guide-jobsearch">Star the guide or suggest a change on GitHub</a>.</p>
+<p><small>Written by <a href="https://github.com/jimzucker">Jim Zucker</a>. This is one person’s experience, and results vary.</small></p>
+</div>
+</div></section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const show=()=>{
+  const o=$('t').selectedOptions[0],hit=o.value==='1';
+  const rows=[...(hit?[['You',o.text,1]]:[]),['Candidate A','Engineering Manager'],['Candidate B','Engineering Manager'],['Candidate C','Engineering Manager']];
+  $('r').innerHTML=rows.map(r=>`<li class="${r[2]?'you':''}"><span>${r[0]}</span><span>${r[1]}</span></li>`).join('');
+  $('say').textContent=hit?'You match the search, so the recruiter sees you.':`“${o.text}” isn’t what they typed. You could do the job, and they never see you.`;
+};
+$('t').addEventListener('change',show);show();
+// Ticks are kept only in this browser.
+const K='hg-steps';let on=[];
+try{on=JSON.parse(localStorage.getItem(K))||[]}catch{}
+const hs=[...document.querySelectorAll('.hd')];
+hs.forEach((h,i)=>{
+  const l=document.createElement('label');l.className='done';
+  l.innerHTML=`<input type="checkbox" id="s${i+1}" aria-label="Step ${i+1} done">Done`;
+  h.append(l);const c=l.firstChild;c.checked=on.includes(i+1);c.addEventListener('change',save);
+});
+function count(){$('n').textContent=on.length?`${on.length} of ${hs.length} done. Ticks are saved in this browser.`:'Tick each step as you go.';$('reset').hidden=!on.length}
+function save(){on=hs.map((_,i)=>i+1).filter(i=>$('s'+i).checked);try{localStorage.setItem(K,JSON.stringify(on))}catch{}count()}
+$('reset').addEventListener('click',()=>{hs.forEach((_,i)=>$('s'+(i+1)).checked=false);save()});
+count();
+}
+</script>
+</body>
+</html>
