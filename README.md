@@ -106,7 +106,7 @@ This checks:
 
 👉 Do not skip this
 
-I used Jobscan (~$70 for 3 months, 2 free scans)
+I used Jobscan (at last check: ~$90 for 3 months, 5 free scans a month; the free trial bills you automatically unless you cancel)
 
 https://app.jobscan.co/?ref=4767321&utm_source=referral-program&utm_medium=referral&utm_campaign=10-scan-referral-program (my referral link)
 
