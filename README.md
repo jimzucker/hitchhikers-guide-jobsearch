@@ -1,5 +1,7 @@
 # 🚀 The Hitchhiker’s Guide to Job Searches
 
+**👉 [Use the interactive guide](https://jimzucker.github.io/hitchhikers-guide-jobsearch/)**
+
 ### How to Get Found by Recruiters (Instead of Applying Into the Void)
 
 ---
