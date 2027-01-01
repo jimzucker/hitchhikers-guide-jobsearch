@@ -23,7 +23,7 @@ The goal is simple:
 
 If you follow this:
 
-* 📈 2–5x more recruiter outreach (within weeks)
+* 📈 more recruiter outreach
 * 🎯 75%+ ATS match scores
 * 💼 better, more relevant opportunities
 
