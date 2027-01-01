@@ -172,6 +172,10 @@ li:has(.done :checked) .b{opacity:.72}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .pair div{border:1px solid var(--rule);border-radius:10px;padding:14px 16px 11px}
 .pair span{display:block;color:var(--soft);font-size:15px}
+details{border:1px solid var(--rule);border-radius:10px}
+summary{cursor:pointer;font-weight:600;padding:13px 16px 10px;min-height:48px}
+details[open] summary{border-bottom:1px solid var(--rule)}
+.more{padding:16px}.more>*+*{margin-top:12px}.more h4{margin:22px 0 0;font-size:18px;line-height:1.25}.more>h4:first-child{margin-top:0}.more h4+*{margin-top:6px}.more .pair p{margin-top:8px}.more .pair b{color:inherit}
 figure{margin:0}figure img{display:block;border:1px solid var(--rule);border-radius:10px}figcaption{color:var(--soft);font-size:15px;margin-top:8px}
 @media(max-width:600px){ol>li{grid-template-columns:48px minmax(0,1fr);gap:0 14px}.no{width:48px;height:48px;font-size:21px}ol>li:not(:last-child)::before{left:22px;top:56px}.hd{min-height:48px}.pair{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -198,6 +202,18 @@ figure{margin:0}figure img{display:block;border:1px solid var(--rule);border-rad
 <li><span class="no">5</span><div><div class="hd"><h3>Make LinkedIn match your resume</h3></div><div class="b">
 <p>Recruiters compare the two. Your fit should be obvious in <b>10 seconds</b>.</p>
 <ul><li>Make your job title the headline, such as “AWS Solutions Architect | Engineering Manager”.</li><li>Copy your resume bullets across. Use the strong ones and don’t be shy.</li><li>Add skills and certifications. Overlapping skills are fine.</li><li>Use a good photo, a clean email address and a first-last public URL.</li></ul>
+<details><summary>Show me where to click</summary><div class="more">
+<p>On a computer, choose <b>Me</b>, then <b>View Profile</b>. Everything starts from that page.</p>
+<ul>
+<li><b>Headline and photo:</b> use the Edit (pencil) icon in the top section of your profile.</li>
+<li><b>Experience:</b> scroll to the job, use its pencil icon, then paste in your resume bullets.</li>
+<li><b>About:</b> use the pencil icon there to add your new summary.</li>
+<li><b>Skills:</b> choose <b>Add profile section</b>, then <b>Core</b>, then <b>Add skills</b>. You can list up to 100.</li>
+<li><b>Public URL:</b> use the pencil icon beside <b>Public profile &amp; URL</b>, on the right.</li>
+<li><b>Resume file (optional):</b> add it to your <b>Featured</b> section. Take your phone number and street address off it first.</li>
+</ul>
+<p>Save each change. If a section is missing, look for it under <b>Add profile section</b>. LinkedIn moves things around, so check <a href="https://www.linkedin.com/help/linkedin/answer/a540837/add-sections-to-your-profile">LinkedIn Help</a> if something isn’t where this says.</p>
+</div></details>
 </div></div></li>
 <li><span class="no">6</span><div><div class="hd"><h3>Turn on “Open to Work”</h3></div><div class="b">
 <p>Already on? Turn it off and on again. Add standard job titles, then choose who can see it. Posting it publicly is optional.</p>
@@ -209,7 +225,17 @@ figure{margin:0}figure img{display:block;border:1px solid var(--rule);border-rad
 <li><span class="no">8</span><div><div class="hd"><h3>Use Upwork to build proof</h3></div><div class="b">
 <p>At first the goal is experience and credibility, not money. Say what you do, who you help and what results you deliver.</p>
 <div class="pair"><div><span>Generic</span>DevOps Engineer<br>“I do DevOps”</div><div><span>Searchable</span>CTO-Level Fintech &amp; DevOps | AWS, CI/CD, Trading Systems<br>“I help fintech companies build trading systems”</div></div>
-<p>Then add three to five portfolio items, such as a Kafka project, a CI/CD pipeline or a cost optimization. Give each a short description, three to five skills and what you delivered.</p>
+<p>The <b>title matters most</b>, because it has to match what clients search for. Next comes the <b>portfolio</b>: add three to five items that prove you can do the work.</p>
+<details><summary>See a full example</summary><div class="more">
+<h4>My profile, before and after</h4>
+<div class="pair"><div><span>Before</span><b>DevOps Consultant | AWS, CI/CD, Cloud Infrastructure</b><p>“Experienced with AWS, Docker, Jenkins, and deployments.”</p></div><div><span>After</span><b>CTO-Level Fintech &amp; DevOps | AWS, CI/CD, Trading Systems</b><p>“I help fintech companies fix and scale complex trading and DevOps platforms, especially when systems are slow, fragile, or blocking growth.”</p></div></div>
+<p>The first lists tools. The second names a niche, a client and a problem to solve.</p>
+<h4>A description you can adapt</h4>
+<p>“I help <b>[who]</b> do <b>[what]</b> using <b>[your skills]</b>.” For example: “I help fintech companies build and scale trading platforms using AWS, Kafka, and CI/CD pipelines.”</p>
+<h4>Portfolio ideas</h4>
+<ul><li>Kafka project</li><li>AWS architecture</li><li>CI/CD pipeline</li><li>Trading system</li><li>Cost optimization</li></ul>
+<p>Give each one a short description, three to five skills and what you delivered.</p>
+</div></details>
 </div></div></li>
 <li><span class="no">9</span><div><div class="hd"><h3>Track it like a project (optional)</h3></div><div class="b">
 <p>Use Jira or any Kanban board with four columns: To Do, Planned, In Progress, Done.</p>
